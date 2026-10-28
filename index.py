@@ -21,26 +21,29 @@
 #         print('world')
 #     return wrapper
 
-# @greet_decorator
-# def greet() :
-#     print('hello')
+# # @greet_decorator
+# # def greet() :
+# #     print('hello')
 
 # @greet_decorator
 # def display():
 #     pass
 
-# greet()
+# # greet()
 # display()
 
 # iterator 
 # An iterstor is an object that allows you to acces elements one by one using the next ()
 # function
 
-# fruits = ['apple' , 'orange', 'kiwi', 'bananan']
+fruits = ['apple' , 'orange', 'kiwi', 'bananan']
 
-# it = iter (fruits)
-# print(next(it))
-# print(next(it))
+it = iter (fruits)
+print(next(it))
+
+print(next(it))
+print(next(it))
+print(next(it))
 
 
 
